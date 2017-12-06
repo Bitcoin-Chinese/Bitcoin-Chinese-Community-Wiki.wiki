@@ -14,15 +14,15 @@
 可以參考[Cryptocurrency Market Capitalizations 中的 Bitcoin](https://coinmarketcap.com/currencies/bitcoin/#markets)
 
 ## 台灣交易所
-* [Bito Pro](https://www.bitopro.com/) - [於1111人力銀行 公司簡介](https://www.1111.com.tw/job-bank/company-description.asp?nNo=50502164)    
+* [Bito Pro](https://www.bitopro.com/) --- [DATAGOVTW 資料臺灣](https://www.1111.com.tw/job-bank/company-descriptio) 
 * [天馬虛擬商品交換平台TMDEX](https://tmdex.zendesk.com/hc/zh-cn)    
-* [Maicoin Max](https://max.maicoin.com/) - [DATAGOVTW 資料臺灣](http://datagovtw.com/company.php?id=54687323)
-* [柯賓漢](https://cobinhood.com/) - [DATAGOVTW 資料臺灣](http://datagovtw.com/company.php?id=52894536)
-* [比特之星數位資產服務平台](https://www.bitstarex.com/) - [DATAGOVTW 資料臺灣](http://datagovtw.com/company.php?id=45879427)
+* [Maicoin Max](https://max.maicoin.com/) --- [DATAGOVTW 資料臺灣](http://datagovtw.com/company.php?id=54687323)
+* [柯賓漢](https://cobinhood.com/) --- [DATAGOVTW 資料臺灣](http://datagovtw.com/company.php?id=52894536)
+* [比特之星數位資產服務平台](https://www.bitstarex.com/) --- [DATAGOVTW 資料臺灣](http://datagovtw.com/company.php?id=45879427)
 
 ## 台灣兌幣所、代收付
-* [幣託BitoEX](https://www.bitoex.com/) - [於1111人力銀行 公司簡介](https://www.1111.com.tw/job-bank/company-description.asp?nNo=50502164)  - [DATAGOVTW 資料臺灣](https://www.1111.com.tw/job-bank/company-descriptio)  
-* [Maicoin](https://www.maicoin.com/zh-TW) - [DATAGOVTW 資料臺灣](http://datagovtw.com/company.php?id=54687323)
+* [幣託BitoEX](https://www.bitoex.com/) --- [DATAGOVTW 資料臺灣](https://www.1111.com.tw/job-bank/company-descriptio)  
+* [Maicoin](https://www.maicoin.com/zh-TW) --- [DATAGOVTW 資料臺灣](http://datagovtw.com/company.php?id=54687323)
 
 ## 比特幣錢包推薦
 * [Bitcoin.org](https://bitcoin.org/zh_TW/choose-your-wallet)：在這裡有支援個平台的比特幣錢包，可以在這裡挑選適合自己的錢包
