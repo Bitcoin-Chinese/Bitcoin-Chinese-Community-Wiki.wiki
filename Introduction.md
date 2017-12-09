@@ -14,15 +14,15 @@
 可以參考[Cryptocurrency Market Capitalizations 中的 Bitcoin](https://coinmarketcap.com/currencies/bitcoin/#markets)
 
 ## 台灣交易所
-* [Bito Pro](https://www.bitopro.com/) --- [DATAGOVTW 資料臺灣](https://www.1111.com.tw/job-bank/company-descriptio) 
-* [天馬虛擬商品交換平台TMDEX](https://tmdex.zendesk.com/hc/zh-cn)    
-* [Maicoin Max](https://max.maicoin.com/) --- [DATAGOVTW 資料臺灣](http://datagovtw.com/company.php?id=54687323)
-* [柯賓漢](https://cobinhood.com/) --- [DATAGOVTW 資料臺灣](http://datagovtw.com/company.php?id=52894536)
-* [比特之星數位資產服務平台](https://www.bitstarex.com/) --- [DATAGOVTW 資料臺灣](http://datagovtw.com/company.php?id=45879427)
+* [Bito Pro](https://www.bitopro.com/)[[wiki](https://github.com/Bitcoin-Chinese/Bitcoin-Chinese-Community-Wiki/wiki/Bito-Pro)] --- [DATAGOVTW 資料臺灣](https://www.1111.com.tw/job-bank/company-descriptio) 
+* [天馬虛擬商品交換平台TMDEX](https://tmdex.zendesk.com/hc/zh-cn)[[wiki](https://github.com/Bitcoin-Chinese/Bitcoin-Chinese-Community-Wiki/wiki/%E5%A4%A9%E9%A6%AC%E8%99%9B%E6%93%AC%E5%95%86%E5%93%81%E4%BA%A4%E6%8F%9B%E5%B9%B3%E5%8F%B0TMDEX)]    
+* [Maicoin Max](https://max.maicoin.com/)[[wiki](https://github.com/Bitcoin-Chinese/Bitcoin-Chinese-Community-Wiki/wiki/Maicoin-Max)] --- [DATAGOVTW 資料臺灣](http://datagovtw.com/company.php?id=54687323)
+* [柯賓漢](https://cobinhood.com/)[[wiki](https://github.com/Bitcoin-Chinese/Bitcoin-Chinese-Community-Wiki/wiki/%E6%9F%AF%E8%B3%93%E6%BC%A2)] --- [DATAGOVTW 資料臺灣](http://datagovtw.com/company.php?id=52894536)
+* [比特之星數位資產服務平台](https://www.bitstarex.com/)[[wiki](https://github.com/Bitcoin-Chinese/Bitcoin-Chinese-Community-Wiki/wiki/%E6%AF%94%E7%89%B9%E4%B9%8B%E6%98%9F%E6%95%B8%E4%BD%8D%E8%B3%87%E7%94%A2%E6%9C%8D%E5%8B%99%E5%B9%B3%E5%8F%B0)] --- [DATAGOVTW 資料臺灣](http://datagovtw.com/company.php?id=45879427)
 
 ## 台灣兌幣所、代收付
-* [幣託BitoEX](https://www.bitoex.com/) --- [DATAGOVTW 資料臺灣](https://www.1111.com.tw/job-bank/company-descriptio)  
-* [Maicoin](https://www.maicoin.com/zh-TW) --- [DATAGOVTW 資料臺灣](http://datagovtw.com/company.php?id=54687323)
+* [幣託BitoEX](https://www.bitoex.com/) [[wiki](https://github.com/Bitcoin-Chinese/Bitcoin-Chinese-Community-Wiki/wiki/%E5%B9%A3%E8%A8%97BitoEX)]--- [DATAGOVTW 資料臺灣](https://www.1111.com.tw/job-bank/company-descriptio)  
+* [Maicoin](https://www.maicoin.com/zh-TW)[[wiki](https://github.com/Bitcoin-Chinese/Bitcoin-Chinese-Community-Wiki/wiki/Maicoin)] --- [DATAGOVTW 資料臺灣](http://datagovtw.com/company.php?id=54687323)
 
 ## 比特幣錢包推薦
 * [Bitcoin.org](https://bitcoin.org/zh_TW/choose-your-wallet)：在這裡有支援個平台的比特幣錢包，可以在這裡挑選適合自己的錢包
