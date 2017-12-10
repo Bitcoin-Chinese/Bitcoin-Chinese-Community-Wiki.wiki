@@ -28,3 +28,9 @@ __歡迎大家自行新增相關版面 編輯  如：錢包使用教學、交易
 
 ## 比特幣錢包推薦
 * [Bitcoin.org](https://bitcoin.org/zh_TW/choose-your-wallet)：在這裡有支援個平台的比特幣錢包，可以在這裡挑選適合自己的錢包
+
+## 比特幣區塊鏈檢視器
+* [blockchain.info](https://blockchain.info/)
+* [blockcypher](https://live.blockcypher.com/btc/)
+* [blocktrail](https://www.blocktrail.com/BTC)
+* [tradeblock](https://tradeblock.com/bitcoin)
