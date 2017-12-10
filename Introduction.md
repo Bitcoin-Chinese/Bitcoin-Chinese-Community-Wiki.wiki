@@ -1,3 +1,5 @@
+__歡迎大家自行新增相關版面 編輯  如：錢包使用教學、交易所教學、加密貨幣相關技術、文獻整理__
+
 # 比特幣簡介
 * [bitcoin.org 首頁](https://bitcoin.org/zh_TW/)
 * [bitcoin.org 比特幣常見問題](https://bitcoin.org/zh_TW/faq)
